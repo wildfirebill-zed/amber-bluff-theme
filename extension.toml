@@ -1,0 +1,8 @@
+id = "amber-bluff-theme"
+name = "Amber Bluff Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A amber bluff theme for Zed."
+repository = "https://github.com/example/amber-bluff-theme"
+themes = ["./themes/amber-bluff.json"]
